@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Smoke-test fixture: a 200 m road north from 0,0 (flat FG at 50) and a
+     widening edge alignment from e = 3.3 to 7.7 with a rising profile EP. -->
+<LandXML xmlns="http://www.landxml.org/schema/LandXML-1.2" version="1.2">
+  <Units><Metric linearUnit="meter" angularUnit="decimal degrees" directionUnit="decimal degrees"/></Units>
+  <Alignments name="T">
+    <Alignment name="Road" length="200" staStart="0.">
+      <CoordGeom><Line><Start>0 0</Start><End>200 0</End></Line></CoordGeom>
+      <Profile name="Road"><ProfAlign name="FG"><PVI>0 50</PVI><PVI>200 50</PVI></ProfAlign></Profile>
+    </Alignment>
+    <Alignment name="Edge" length="220.044" staStart="0.">
+      <CoordGeom><Line><Start>-10 3.3</Start><End>210 7.7</End></Line></CoordGeom>
+      <Profile name="Edge"><ProfAlign name="EP"><PVI>0 49</PVI><PVI>220.044 51.20044</PVI></ProfAlign></Profile>
+    </Alignment>
+  </Alignments>
+</LandXML>

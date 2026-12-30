@@ -1,0 +1,21 @@
+[package]
+name = "civil_engine"
+version = "0.1.0"
+description = "Civil-OCS headless civil engine: alignments, profiles, surfaces, corridors. Alignment and profile geometry ported from FreeCAD Road."
+edition.workspace = true
+license = "LGPL-2.1-or-later AND GPL-3.0-or-later"
+repository.workspace = true
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+spade = "2"
+# PKT import (Civil 3D subassemblies): a .pkt is a ZIP of XML parts.
+flate2 = "1"
+roxmltree = "0.20"
+# Save times are stored UTC and shown in local time (format::local_time).
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+
+[dev-dependencies]
+# The 11th Avenue view-model test reads the user's LandXML export.
+civil_landxml = { path = "../civil_landxml" }

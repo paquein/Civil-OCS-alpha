@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "name": "Param Lane",
+  "side": "Left",
+  "parameters": [
+    { "name": "LaneWidth", "value": 3.5 },
+    { "name": "LaneSlope", "value": -2.0 },
+    { "name": "ShoulderWidth", "value": 1.5 }
+  ],
+  "points": [
+    {
+      "name": "E",
+      "code": "ETW",
+      "rule": { "type": "WidthSlope", "width": "LaneWidth", "slope": "LaneSlope" },
+      "superelevation": true
+    },
+    {
+      "name": "S",
+      "code": "EPS",
+      "from": "E",
+      "rule": { "type": "WidthSlope", "width": "ShoulderWidth", "slope": -4.0 },
+      "shoulder": true
+    },
+    {
+      "name": "DL",
+      "code": "DL",
+      "from": "S",
+      "rule": { "type": "SlopeToSurface", "cut": 50.0, "fill": 50.0 }
+    }
+  ],
+  "links": [
+    { "from": "Origin", "to": "E", "code": "Top" },
+    { "from": "E", "to": "S", "code": "Top" },
+    { "from": "S", "to": "DL", "code": "Top" }
+  ]
+}

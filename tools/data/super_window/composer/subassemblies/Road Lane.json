@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "name": "Road Lane",
+  "side": "Left",
+  "points": [
+    {
+      "name": "E",
+      "code": "ETW",
+      "rule": { "type": "WidthSlope", "width": 3.5, "slope": -2.0 },
+      "superelevation": true
+    },
+    {
+      "name": "S",
+      "code": "EPS",
+      "from": "E",
+      "rule": { "type": "WidthSlope", "width": 1.5, "slope": -4.0 },
+      "shoulder": true
+    },
+    {
+      "name": "DL",
+      "code": "DL",
+      "from": "S",
+      "rule": { "type": "SlopeToSurface", "cut": 50.0, "fill": 50.0 }
+    }
+  ],
+  "links": [
+    { "from": "Origin", "to": "E", "code": "Top" },
+    { "from": "E", "to": "S", "code": "Top" },
+    { "from": "S", "to": "DL", "code": "Top" }
+  ]
+}

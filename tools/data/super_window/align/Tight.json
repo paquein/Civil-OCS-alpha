@@ -1,0 +1,9 @@
+{
+  "name": "Tight",
+  "staStart": 0.0,
+  "CoordGeom": [
+    {"Type": "Line", "Start": [0.0, 0.0], "End": [270.0, 0.0]},
+    {"Type": "Curve", "rot": "cw", "Start": [270.0, 0.0], "Center": [270.0, -30.0], "End": [300.0, -30.0], "PI": [300.0, 0.0]},
+    {"Type": "Line", "Start": [300.0, -30.0], "End": [300.0, -230.0]}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "FG",
+  "alignment": "Cross Street",
+  "source": {
+    "type": "Layout"
+  },
+  "pvis": [
+    {
+      "station": 0.0,
+      "elevation": 101.0
+    },
+    {
+      "station": 141.421,
+      "elevation": 101.0
+    }
+  ]
+}

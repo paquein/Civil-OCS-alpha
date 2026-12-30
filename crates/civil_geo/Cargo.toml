@@ -1,0 +1,32 @@
+[package]
+name = "civil_geo"
+version = "0.1.0"
+description = "Civil-OCS headless geospatial helpers: coordinate conversion, GeoTIFF/COG reading, grid resampling."
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+# Pure-Rust port of PROJ.4 (MIT OR Apache-2.0). `crs-definitions` (CC0-1.0)
+# adds the EPSG -> proj string table; its WKT gives each system's name and
+# area of use (AREA, BBOX) to `catalog`, at about 7 MB in the binary.
+proj4rs = { version = "0.1", default-features = false, features = ["crs-definitions"] }
+crs-definitions = { version = "0.4", default-features = false, features = ["proj4", "wkt"] }
+# TIFF structure: classic/BigTIFF headers, IFD chain, tags (MIT). Chunks are decoded here.
+tiff = "0.11"
+# Deflate (MIT OR Apache-2.0) and LZW (MIT OR Apache-2.0) for strip/tile data; both are in tiff's tree already.
+flate2 = "1"
+weezl = "0.1"
+# Blocking HTTP range requests for Cloud Optimized GeoTIFFs, rustls only, no system TLS (MIT OR Apache-2.0).
+ureq = { version = "3", default-features = false, features = ["rustls"] }
+# PNG and JPEG tiles and pictures (MIT OR Apache-2.0); the host reads the picture with the same crate.
+# STAC search responses (MIT OR Apache-2.0).
+serde_json = "1"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg"] }
+# LAS 1.0-1.4 point clouds, and LAZ through the pure-Rust `laz` port of LASzip, its chunks
+# decompressed on all cores (las: MIT; laz: Apache-2.0; rayon is in the tree already).
+las = { version = "0.11", default-features = false, features = ["laz-parallel"] }
+
+[features]
+# Exposes `test_tiff` (a GeoTIFF writer) to other crates' tests.
+test-support = []

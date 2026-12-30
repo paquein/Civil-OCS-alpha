@@ -1,0 +1,17 @@
+[plugin]
+id = "io.github.paquein.civil"
+name = "Civil-OCS"
+version = "0.1.0"
+description = "Road workbench tools: alignments, profiles, LandXML"
+author = "paquein"
+license = "GPL-3.0-only"
+repository = "paquein/Civil-OCS-alpha"
+
+[opencad]
+api_version = 108
+ribbon_order = 60
+command_prefixes = ["RD_"]
+xdata_apps = ["CIVIL"]
+# Filled in by tools/install.sh from the toolchain and Cargo.lock.
+rustc_version = "@RUSTC_VERSION@"
+acadrust_source = "@ACADRUST_SOURCE@"

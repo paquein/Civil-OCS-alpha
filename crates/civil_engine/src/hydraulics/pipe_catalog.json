@@ -1,0 +1,166 @@
+{
+  "note": "Shipped parts catalog (U1). TYPICAL values for a start, not a supplier's data: check them against the pipes you buy and change them in <project>/hydraulics/pipes/catalog.json (a material or structure of the same name there replaces this one). Sizes in millimetres: nominal, inside (ID), outside (OD) or wall. Structure sizes in metres. maxDeflection (U2): the largest deflection a joint takes, degrees (push-on ductile iron about 3, gasketed PVC about 1, fused PE about 5 at 5 m vertices); beyond it a water pipe gets a bend.",
+  "materials": [
+    {
+      "name": "Concrete",
+      "aliases": ["RCP", "Reinforced concrete"],
+      "kinds": ["storm", "sanitary"],
+      "n": 0.013,
+      "hazenC": 120.0,
+      "roughness": 0.3,
+      "maxDeflection": 1.5,
+      "note": "Reinforced concrete pipe, ASTM C76 Wall B (wall = nominal inches / 12 + 1 in), metric rounding; inside = nominal. n 0.013 (0.011-0.015), C 120 and roughness 0.3 mm (0.3-3) are typical values.",
+      "sizes": [
+        {"nominal": 300, "inside": 300, "wall": 51},
+        {"nominal": 375, "inside": 375, "wall": 57},
+        {"nominal": 450, "inside": 450, "wall": 64},
+        {"nominal": 525, "inside": 525, "wall": 70},
+        {"nominal": 600, "inside": 600, "wall": 76},
+        {"nominal": 675, "inside": 675, "wall": 83},
+        {"nominal": 750, "inside": 750, "wall": 89},
+        {"nominal": 825, "inside": 825, "wall": 95},
+        {"nominal": 900, "inside": 900, "wall": 102},
+        {"nominal": 1050, "inside": 1050, "wall": 114},
+        {"nominal": 1200, "inside": 1200, "wall": 127},
+        {"nominal": 1350, "inside": 1350, "wall": 140},
+        {"nominal": 1500, "inside": 1500, "wall": 152},
+        {"nominal": 1800, "inside": 1800, "wall": 178}
+      ]
+    },
+    {
+      "name": "PVC",
+      "aliases": ["PVC SDR35", "PVC sewer"],
+      "kinds": ["storm", "sanitary"],
+      "n": 0.010,
+      "hazenC": 150.0,
+      "roughness": 0.0015,
+      "maxDeflection": 1.0,
+      "note": "PVC gravity sewer: ASTM D3034 SDR 35 up to 375 (wall = OD / 35), ASTM F679 PS46 T-1 from 450 (typical walls). n 0.010 (0.009-0.011) is typical.",
+      "sizes": [
+        {"nominal": 100, "inside": 101.0, "outside": 107.1},
+        {"nominal": 150, "inside": 150.2, "outside": 159.4},
+        {"nominal": 200, "inside": 201.2, "outside": 213.4},
+        {"nominal": 250, "inside": 251.5, "outside": 266.7},
+        {"nominal": 300, "inside": 299.3, "outside": 317.5},
+        {"nominal": 375, "inside": 366.4, "outside": 388.6},
+        {"nominal": 450, "inside": 449.6, "outside": 475.0},
+        {"nominal": 525, "inside": 530.2, "outside": 560.0},
+        {"nominal": 600, "inside": 596.4, "outside": 630.0},
+        {"nominal": 675, "inside": 672.2, "outside": 710.0}
+      ]
+    },
+    {
+      "name": "HDPE",
+      "aliases": ["HDPE corrugated", "HDPE-C"],
+      "kinds": ["storm", "sanitary"],
+      "n": 0.012,
+      "note": "Corrugated dual-wall HDPE with a smooth inside, AASHTO M294 type S; inside = nominal; the outside diameters are typical manufacturers' values (they differ by maker). n 0.012 is typical.",
+      "sizes": [
+        {"nominal": 300, "inside": 300, "outside": 368},
+        {"nominal": 375, "inside": 375, "outside": 457},
+        {"nominal": 450, "inside": 450, "outside": 533},
+        {"nominal": 600, "inside": 600, "outside": 711},
+        {"nominal": 750, "inside": 750, "outside": 914},
+        {"nominal": 900, "inside": 900, "outside": 1067},
+        {"nominal": 1050, "inside": 1050, "outside": 1219},
+        {"nominal": 1200, "inside": 1200, "outside": 1372},
+        {"nominal": 1500, "inside": 1500, "outside": 1702}
+      ]
+    },
+    {
+      "name": "HDPE smooth",
+      "aliases": ["PE", "HDPE-S", "PE100"],
+      "kinds": ["storm", "sanitary", "water"],
+      "n": 0.010,
+      "hazenC": 150.0,
+      "roughness": 0.007,
+      "maxDeflection": 5.0,
+      "note": "Solid-wall polyethylene PE100 SDR 17, ISO 4427 (nominal = outside diameter). n 0.010, C 150 and roughness 0.007 mm are typical.",
+      "sizes": [
+        {"nominal": 110, "outside": 110, "inside": 96.8},
+        {"nominal": 160, "outside": 160, "inside": 141.0},
+        {"nominal": 200, "outside": 200, "inside": 176.2},
+        {"nominal": 250, "outside": 250, "inside": 220.4},
+        {"nominal": 315, "outside": 315, "inside": 277.6},
+        {"nominal": 400, "outside": 400, "inside": 352.6},
+        {"nominal": 500, "outside": 500, "inside": 440.6},
+        {"nominal": 630, "outside": 630, "inside": 555.2}
+      ]
+    },
+    {
+      "name": "Ductile iron",
+      "aliases": ["DI", "DIP"],
+      "kinds": ["water", "sanitary"],
+      "n": 0.012,
+      "hazenC": 140.0,
+      "roughness": 0.1,
+      "maxDeflection": 3.0,
+      "note": "Ductile iron, ISO 2531 / EN 545 outside diameters, class K9 walls; the cement lining is not deducted from the inside. n 0.012, C 140 and roughness 0.1 mm (cement lined) are typical.",
+      "sizes": [
+        {"nominal": 100, "outside": 118, "wall": 6.0},
+        {"nominal": 150, "outside": 170, "wall": 6.0},
+        {"nominal": 200, "outside": 222, "wall": 6.3},
+        {"nominal": 250, "outside": 274, "wall": 6.8},
+        {"nominal": 300, "outside": 326, "wall": 7.2},
+        {"nominal": 400, "outside": 429, "wall": 8.1},
+        {"nominal": 500, "outside": 532, "wall": 9.0},
+        {"nominal": 600, "outside": 635, "wall": 9.9}
+      ]
+    },
+    {
+      "name": "Steel",
+      "aliases": ["Carbon steel", "CS"],
+      "kinds": ["water", "storm"],
+      "n": 0.012,
+      "hazenC": 120.0,
+      "roughness": 0.045,
+      "maxDeflection": 1.0,
+      "note": "Steel pipe, ASME B36.10 standard wall. n 0.012, C 120 and roughness 0.045 mm (commercial steel) are typical.",
+      "sizes": [
+        {"nominal": 100, "outside": 114.3, "wall": 6.02},
+        {"nominal": 150, "outside": 168.3, "wall": 7.11},
+        {"nominal": 200, "outside": 219.1, "wall": 8.18},
+        {"nominal": 250, "outside": 273.1, "wall": 9.27},
+        {"nominal": 300, "outside": 323.9, "wall": 9.53},
+        {"nominal": 400, "outside": 406.4, "wall": 9.53},
+        {"nominal": 450, "outside": 457.0, "wall": 9.53},
+        {"nominal": 600, "outside": 610.0, "wall": 9.53}
+      ]
+    },
+    {
+      "name": "Vitrified clay",
+      "aliases": ["VCP", "Clay"],
+      "kinds": ["sanitary", "storm"],
+      "n": 0.013,
+      "hazenC": 110.0,
+      "roughness": 0.6,
+      "maxDeflection": 1.0,
+      "note": "Vitrified clay, extra strength; inside = nominal. The walls are APPROXIMATE (they differ by maker and class): enter your supplier's.",
+      "sizes": [
+        {"nominal": 150, "inside": 150, "wall": 19},
+        {"nominal": 200, "inside": 200, "wall": 22},
+        {"nominal": 250, "inside": 250, "wall": 25},
+        {"nominal": 300, "inside": 300, "wall": 29},
+        {"nominal": 375, "inside": 375, "wall": 35},
+        {"nominal": 450, "inside": 450, "wall": 41},
+        {"nominal": 525, "inside": 525, "wall": 48},
+        {"nominal": 600, "inside": 600, "wall": 54}
+      ]
+    }
+  ],
+  "structures": [
+    {"name": "Manhole 1.2 m", "kind": "manhole", "inside": 1.2, "wall": 0.125, "kinds": ["storm", "sanitary"], "note": "Precast round manhole; walls typical (ASTM C478: 48 in with 5 in)."},
+    {"name": "Manhole 1.5 m", "kind": "manhole", "inside": 1.5, "wall": 0.15, "kinds": ["storm", "sanitary"]},
+    {"name": "Manhole 1.8 m", "kind": "manhole", "inside": 1.8, "wall": 0.175, "kinds": ["storm", "sanitary"]},
+    {"name": "Junction box 1.2 m", "kind": "junction", "inside": 1.2, "wall": 0.15, "kinds": ["storm", "sanitary"]},
+    {"name": "Grate inlet 0.9 m", "kind": "inletGrate", "inside": 0.9, "wall": 0.15, "kinds": ["storm"]},
+    {"name": "Curb inlet 0.9 m", "kind": "inletCurb", "inside": 0.9, "wall": 0.15, "kinds": ["storm"]},
+    {"name": "Cleanout 150 mm", "kind": "cleanout", "inside": 0.15, "wall": 0.01, "kinds": ["sanitary"]},
+    {"name": "Outfall", "kind": "outfall", "inside": 0.0, "wall": 0.0, "kinds": ["storm", "sanitary"]},
+    {"name": "Headwall", "kind": "headwall", "inside": 0.0, "wall": 0.0, "kinds": ["storm"]},
+    {"name": "Valve", "kind": "valve", "inside": 0.3, "wall": 0.0, "kinds": ["water"], "note": "Gate, butterfly, check valves and PRVs (U2): the fitting type is set by RD_WATERFIT; the size is the valve box drawn in plan."},
+    {"name": "Fitting", "kind": "fitting", "inside": 0.0, "wall": 0.0, "kinds": ["water"]},
+    {"name": "Hydrant", "kind": "hydrant", "inside": 0.3, "wall": 0.0, "kinds": ["water"]},
+    {"name": "Valve box 1.2 m", "kind": "manhole", "inside": 1.2, "wall": 0.125, "kinds": ["water"]}
+  ]
+}

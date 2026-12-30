@@ -1,0 +1,19 @@
+{
+  "name": "Drain Straight",
+  "staStart": 0.0,
+  "CoordGeom": [
+    {
+      "Type": "Line",
+      "Start": [
+        0.0,
+        0.0
+      ],
+      "End": [
+        0.0,
+        400.0
+      ],
+      "length": 400.0,
+      "dir": 1.5707963267948966
+    }
+  ]
+}

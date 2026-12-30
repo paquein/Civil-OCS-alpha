@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "name": "Param Road",
+  "pieces": [
+    {
+      "subassembly": "Param Lane",
+      "mirror": true
+    }
+  ]
+}

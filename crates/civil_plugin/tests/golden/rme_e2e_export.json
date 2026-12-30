@@ -1,0 +1,698 @@
+{
+  "format": "civil-ocs-estimate",
+  "version": 1,
+  "project": "Synthetic E2E",
+  "exported": "2026-11-23T00:00:00Z",
+  "units": "metric",
+  "lines": [
+    {
+      "uid": "corr:Main:@0.00:Road Lane #1:shape:Pave:CALC-02",
+      "element": "CALC-02",
+      "kind": "corridor-shape",
+      "measure": "volume",
+      "unit": "m3",
+      "quantity": 70.0,
+      "measures": {
+        "avg_thickness_m": 0.2,
+        "avg_width_m": 3.5,
+        "length_m": 100.0,
+        "own_length_m": 100.0,
+        "plan_area_m2": 350.0,
+        "volume_m3": 70.0
+      },
+      "alignment": "Main Road",
+      "from": 0.0,
+      "to": 100.0,
+      "source": {
+        "assembly": "Road",
+        "code": "Pave",
+        "corridor": "Main",
+        "piece": "Road Lane #1",
+        "region": 1,
+        "side": "left",
+        "subassembly": "Road Lane"
+      },
+      "basis": {
+        "avg_area_m2": 0.7,
+        "avg_thickness_m": 0.2,
+        "avg_width_m": 3.5,
+        "length_m": 100.0,
+        "own_length_m": 100.0,
+        "plan_area_m2": 350.0,
+        "volume_m3": 70.0
+      },
+      "params": {}
+    },
+    {
+      "uid": "corr:Main:@0.00:Road Lane #1:link:E-S:LAN-3",
+      "element": "LAN-3",
+      "kind": "corridor-link",
+      "measure": "area",
+      "unit": "m2",
+      "quantity": 150.0,
+      "measures": {
+        "avg_width_m": 1.5,
+        "length_m": 100.0,
+        "own_length_m": 100.0,
+        "plan_area_m2": 150.0,
+        "slope_area_m2": 150.12
+      },
+      "alignment": "Main Road",
+      "from": 0.0,
+      "to": 100.0,
+      "source": {
+        "assembly": "Road",
+        "code": "E-S",
+        "corridor": "Main",
+        "piece": "Road Lane #1",
+        "region": 1,
+        "side": "left",
+        "subassembly": "Road Lane"
+      },
+      "basis": {
+        "avg_width_m": 1.5,
+        "length_m": 100.0,
+        "own_length_m": 100.0,
+        "plan_area_m2": 150.0,
+        "slope_area_m2": 150.12
+      },
+      "params": {}
+    },
+    {
+      "uid": "corr:Main:@0.00:Road Lane #1:point:E:CON-10",
+      "element": "CON-10",
+      "kind": "corridor-point",
+      "measure": "length",
+      "unit": "m",
+      "quantity": 100.0,
+      "measures": {
+        "length_m": 100.0,
+        "own_length_m": 100.0
+      },
+      "alignment": "Main Road",
+      "from": 0.0,
+      "to": 100.0,
+      "source": {
+        "assembly": "Road",
+        "code": "E",
+        "corridor": "Main",
+        "piece": "Road Lane #1",
+        "region": 1,
+        "side": "left",
+        "subassembly": "Road Lane"
+      },
+      "basis": {
+        "alignment_length_m": 100.0,
+        "length_m": 100.0,
+        "own_length_m": 100.0
+      },
+      "params": {}
+    },
+    {
+      "uid": "corr:Main:@0.00:Road Lane #1 mirrored:shape:Pave:CALC-02",
+      "element": "CALC-02",
+      "kind": "corridor-shape",
+      "measure": "volume",
+      "unit": "m3",
+      "quantity": 70.0,
+      "measures": {
+        "avg_thickness_m": 0.2,
+        "avg_width_m": 3.5,
+        "length_m": 100.0,
+        "own_length_m": 100.0,
+        "plan_area_m2": 350.0,
+        "volume_m3": 70.0
+      },
+      "alignment": "Main Road",
+      "from": 0.0,
+      "to": 100.0,
+      "source": {
+        "assembly": "Road",
+        "code": "Pave",
+        "corridor": "Main",
+        "piece": "Road Lane #1 mirrored",
+        "region": 1,
+        "side": "right",
+        "subassembly": "Road Lane"
+      },
+      "basis": {
+        "avg_area_m2": 0.7,
+        "avg_thickness_m": 0.2,
+        "avg_width_m": 3.5,
+        "length_m": 100.0,
+        "own_length_m": 100.0,
+        "plan_area_m2": 350.0,
+        "volume_m3": 70.0
+      },
+      "params": {}
+    },
+    {
+      "uid": "corr:Main:@0.00:Road Lane #1 mirrored:link:E-S:LAN-3",
+      "element": "LAN-3",
+      "kind": "corridor-link",
+      "measure": "area",
+      "unit": "m2",
+      "quantity": 150.0,
+      "measures": {
+        "avg_width_m": 1.5,
+        "length_m": 100.0,
+        "own_length_m": 100.0,
+        "plan_area_m2": 150.0,
+        "slope_area_m2": 150.12
+      },
+      "alignment": "Main Road",
+      "from": 0.0,
+      "to": 100.0,
+      "source": {
+        "assembly": "Road",
+        "code": "E-S",
+        "corridor": "Main",
+        "piece": "Road Lane #1 mirrored",
+        "region": 1,
+        "side": "right",
+        "subassembly": "Road Lane"
+      },
+      "basis": {
+        "avg_width_m": 1.5,
+        "length_m": 100.0,
+        "own_length_m": 100.0,
+        "plan_area_m2": 150.0,
+        "slope_area_m2": 150.12
+      },
+      "params": {}
+    },
+    {
+      "uid": "corr:Main:@0.00:Road Lane #1 mirrored:point:E:CON-10",
+      "element": "CON-10",
+      "kind": "corridor-point",
+      "measure": "length",
+      "unit": "m",
+      "quantity": 100.0,
+      "measures": {
+        "length_m": 100.0,
+        "own_length_m": 100.0
+      },
+      "alignment": "Main Road",
+      "from": 0.0,
+      "to": 100.0,
+      "source": {
+        "assembly": "Road",
+        "code": "E",
+        "corridor": "Main",
+        "piece": "Road Lane #1 mirrored",
+        "region": 1,
+        "side": "right",
+        "subassembly": "Road Lane"
+      },
+      "basis": {
+        "alignment_length_m": 100.0,
+        "length_m": 100.0,
+        "own_length_m": 100.0
+      },
+      "params": {}
+    },
+    {
+      "uid": "earth:Main:@0.00:fill",
+      "element": "EARTHWORK-FILL",
+      "kind": "earthwork",
+      "measure": "volume",
+      "unit": "m3",
+      "quantity": 525.5,
+      "measures": {
+        "length_m": 100.0,
+        "volume_m3": 525.5
+      },
+      "alignment": "Main Road",
+      "from": 0.0,
+      "to": 100.0,
+      "source": {
+        "assembly": "Road",
+        "corridor": "Main",
+        "region": 1,
+        "surface": "EG"
+      },
+      "basis": {
+        "avg_fill_area_m2": 5.255,
+        "length_m": 100.0,
+        "volume_m3": 525.5
+      },
+      "params": {}
+    },
+    {
+      "uid": "corr:Main:@100.00:Walk Lane #1:shape:Pave:CON-22",
+      "element": "CON-22",
+      "kind": "corridor-shape",
+      "measure": "volume",
+      "unit": "m3",
+      "quantity": 18.0,
+      "measures": {
+        "avg_thickness_m": 0.1,
+        "avg_width_m": 1.5,
+        "length_m": 120.0,
+        "own_length_m": 120.0,
+        "plan_area_m2": 180.0,
+        "volume_m3": 18.0
+      },
+      "alignment": "Main Road",
+      "from": 100.0,
+      "to": 220.0,
+      "source": {
+        "assembly": "Walk",
+        "code": "Pave",
+        "corridor": "Main",
+        "piece": "Walk Lane #1",
+        "region": 2,
+        "side": "left",
+        "subassembly": "Walk Lane"
+      },
+      "basis": {
+        "avg_area_m2": 0.15,
+        "avg_thickness_m": 0.1,
+        "avg_width_m": 1.5,
+        "length_m": 120.0,
+        "own_length_m": 120.0,
+        "plan_area_m2": 180.0,
+        "volume_m3": 18.0
+      },
+      "params": {}
+    },
+    {
+      "uid": "corr:Main:@100.00:Walk Lane #1 mirrored:shape:Pave:CON-22",
+      "element": "CON-22",
+      "kind": "corridor-shape",
+      "measure": "volume",
+      "unit": "m3",
+      "quantity": 18.0,
+      "measures": {
+        "avg_thickness_m": 0.1,
+        "avg_width_m": 1.5,
+        "length_m": 120.0,
+        "own_length_m": 120.0,
+        "plan_area_m2": 180.0,
+        "volume_m3": 18.0
+      },
+      "alignment": "Main Road",
+      "from": 100.0,
+      "to": 220.0,
+      "source": {
+        "assembly": "Walk",
+        "code": "Pave",
+        "corridor": "Main",
+        "piece": "Walk Lane #1 mirrored",
+        "region": 2,
+        "side": "right",
+        "subassembly": "Walk Lane"
+      },
+      "basis": {
+        "avg_area_m2": 0.15,
+        "avg_thickness_m": 0.1,
+        "avg_width_m": 1.5,
+        "length_m": 120.0,
+        "own_length_m": 120.0,
+        "plan_area_m2": 180.0,
+        "volume_m3": 18.0
+      },
+      "params": {}
+    },
+    {
+      "uid": "earth:Main:@100.00:cut",
+      "element": "EARTHWORK-CUT",
+      "kind": "earthwork",
+      "measure": "volume",
+      "unit": "m3",
+      "quantity": 14.25,
+      "measures": {
+        "length_m": 120.0,
+        "volume_m3": 14.25
+      },
+      "alignment": "Main Road",
+      "from": 100.0,
+      "to": 220.0,
+      "source": {
+        "assembly": "Walk",
+        "corridor": "Main",
+        "region": 2,
+        "surface": "EG"
+      },
+      "basis": {
+        "avg_cut_area_m2": 0.1188,
+        "length_m": 120.0,
+        "volume_m3": 14.25
+      },
+      "params": {}
+    },
+    {
+      "uid": "earth:Main:@100.00:fill",
+      "element": "EARTHWORK-FILL",
+      "kind": "earthwork",
+      "measure": "volume",
+      "unit": "m3",
+      "quantity": 44.85,
+      "measures": {
+        "length_m": 120.0,
+        "volume_m3": 44.85
+      },
+      "alignment": "Main Road",
+      "from": 100.0,
+      "to": 220.0,
+      "source": {
+        "assembly": "Walk",
+        "corridor": "Main",
+        "region": 2,
+        "surface": "EG"
+      },
+      "basis": {
+        "avg_fill_area_m2": 0.3738,
+        "length_m": 120.0,
+        "volume_m3": 44.85
+      },
+      "params": {}
+    },
+    {
+      "uid": "corr:Main:@220.00:Apron Lane #1:shape:Pave:CON-18",
+      "element": "CON-18",
+      "kind": "corridor-shape",
+      "measure": "volume",
+      "unit": "m3",
+      "quantity": 42.0,
+      "measures": {
+        "avg_thickness_m": 0.15,
+        "avg_width_m": 2.0,
+        "length_m": 140.0,
+        "own_length_m": 141.5708,
+        "plan_area_m2": 283.1416,
+        "volume_m3": 42.0
+      },
+      "alignment": "Main Road",
+      "from": 220.0,
+      "to": 360.0,
+      "source": {
+        "assembly": "Apron",
+        "code": "Pave",
+        "corridor": "Main",
+        "piece": "Apron Lane #1",
+        "region": 3,
+        "side": "left",
+        "subassembly": "Apron Lane"
+      },
+      "basis": {
+        "avg_area_m2": 0.3,
+        "avg_thickness_m": 0.15,
+        "avg_width_m": 2.0,
+        "length_m": 140.0,
+        "own_length_m": 141.5708,
+        "plan_area_m2": 283.1416,
+        "volume_m3": 42.0
+      },
+      "params": {}
+    },
+    {
+      "uid": "corr:Main:@220.00:Apron Lane #1:point:E:CON-10",
+      "element": "CON-10",
+      "kind": "corridor-point",
+      "measure": "length",
+      "unit": "m",
+      "quantity": 143.1416,
+      "measures": {
+        "length_m": 143.1416,
+        "own_length_m": 143.1416
+      },
+      "alignment": "Main Road",
+      "from": 220.0,
+      "to": 360.0,
+      "source": {
+        "assembly": "Apron",
+        "code": "E",
+        "corridor": "Main",
+        "piece": "Apron Lane #1",
+        "region": 3,
+        "side": "left",
+        "subassembly": "Apron Lane"
+      },
+      "basis": {
+        "alignment_length_m": 140.0,
+        "length_m": 143.1416,
+        "own_length_m": 143.1416
+      },
+      "params": {}
+    },
+    {
+      "uid": "corr:Main:@220.00:Apron Lane #1 mirrored:shape:Pave:CON-18",
+      "element": "CON-18",
+      "kind": "corridor-shape",
+      "measure": "volume",
+      "unit": "m3",
+      "quantity": 42.0,
+      "measures": {
+        "avg_thickness_m": 0.15,
+        "avg_width_m": 2.0,
+        "length_m": 140.0,
+        "own_length_m": 138.4292,
+        "plan_area_m2": 276.8584,
+        "volume_m3": 42.0
+      },
+      "alignment": "Main Road",
+      "from": 220.0,
+      "to": 360.0,
+      "source": {
+        "assembly": "Apron",
+        "code": "Pave",
+        "corridor": "Main",
+        "piece": "Apron Lane #1 mirrored",
+        "region": 3,
+        "side": "right",
+        "subassembly": "Apron Lane"
+      },
+      "basis": {
+        "avg_area_m2": 0.3,
+        "avg_thickness_m": 0.15,
+        "avg_width_m": 2.0,
+        "length_m": 140.0,
+        "own_length_m": 138.4292,
+        "plan_area_m2": 276.8584,
+        "volume_m3": 42.0
+      },
+      "params": {}
+    },
+    {
+      "uid": "corr:Main:@220.00:Apron Lane #1 mirrored:point:E:CON-10",
+      "element": "CON-10",
+      "kind": "corridor-point",
+      "measure": "length",
+      "unit": "m",
+      "quantity": 136.8584,
+      "measures": {
+        "length_m": 136.8584,
+        "own_length_m": 136.8584
+      },
+      "alignment": "Main Road",
+      "from": 220.0,
+      "to": 360.0,
+      "source": {
+        "assembly": "Apron",
+        "code": "E",
+        "corridor": "Main",
+        "piece": "Apron Lane #1 mirrored",
+        "region": 3,
+        "side": "right",
+        "subassembly": "Apron Lane"
+      },
+      "basis": {
+        "alignment_length_m": 140.0,
+        "length_m": 136.8584,
+        "own_length_m": 136.8584
+      },
+      "params": {}
+    },
+    {
+      "uid": "earth:Main:@220.00:cut",
+      "element": "EARTHWORK-CUT",
+      "kind": "earthwork",
+      "measure": "volume",
+      "unit": "m3",
+      "quantity": 347.2,
+      "measures": {
+        "length_m": 140.0,
+        "volume_m3": 347.2
+      },
+      "alignment": "Main Road",
+      "from": 220.0,
+      "to": 360.0,
+      "source": {
+        "assembly": "Apron",
+        "corridor": "Main",
+        "region": 3,
+        "surface": "EG"
+      },
+      "basis": {
+        "avg_cut_area_m2": 2.48,
+        "length_m": 140.0,
+        "volume_m3": 347.2
+      },
+      "params": {}
+    },
+    {
+      "uid": "corr:Main:@360.00:Overlay Lane #1:shape:Pave:PAV-9",
+      "element": "PAV-9",
+      "kind": "corridor-shape",
+      "measure": "volume",
+      "unit": "m3",
+      "quantity": 17.5,
+      "measures": {
+        "avg_thickness_m": 0.05,
+        "avg_width_m": 3.5,
+        "length_m": 100.0,
+        "own_length_m": 100.0,
+        "plan_area_m2": 350.0,
+        "volume_m3": 17.5
+      },
+      "alignment": "Main Road",
+      "from": 360.0,
+      "to": 460.0,
+      "source": {
+        "assembly": "Overlay",
+        "code": "Pave",
+        "corridor": "Main",
+        "piece": "Overlay Lane #1",
+        "region": 4,
+        "side": "left",
+        "subassembly": "Overlay Lane"
+      },
+      "basis": {
+        "avg_area_m2": 0.175,
+        "avg_thickness_m": 0.05,
+        "avg_width_m": 3.5,
+        "length_m": 100.0,
+        "own_length_m": 100.0,
+        "plan_area_m2": 350.0,
+        "volume_m3": 17.5
+      },
+      "params": {}
+    },
+    {
+      "uid": "corr:Main:@360.00:Overlay Lane #1:point:E:LAN-3",
+      "element": "LAN-3",
+      "kind": "corridor-point",
+      "measure": "length",
+      "unit": "m",
+      "quantity": 100.0,
+      "measures": {
+        "length_m": 100.0,
+        "own_length_m": 100.0
+      },
+      "alignment": "Main Road",
+      "from": 360.0,
+      "to": 460.0,
+      "source": {
+        "assembly": "Overlay",
+        "code": "E",
+        "corridor": "Main",
+        "piece": "Overlay Lane #1",
+        "region": 4,
+        "side": "left",
+        "subassembly": "Overlay Lane"
+      },
+      "basis": {
+        "alignment_length_m": 100.0,
+        "length_m": 100.0,
+        "own_length_m": 100.0
+      },
+      "params": {}
+    },
+    {
+      "uid": "corr:Main:@360.00:Overlay Lane #1 mirrored:shape:Pave:PAV-9",
+      "element": "PAV-9",
+      "kind": "corridor-shape",
+      "measure": "volume",
+      "unit": "m3",
+      "quantity": 17.5,
+      "measures": {
+        "avg_thickness_m": 0.05,
+        "avg_width_m": 3.5,
+        "length_m": 100.0,
+        "own_length_m": 100.0,
+        "plan_area_m2": 350.0,
+        "volume_m3": 17.5
+      },
+      "alignment": "Main Road",
+      "from": 360.0,
+      "to": 460.0,
+      "source": {
+        "assembly": "Overlay",
+        "code": "Pave",
+        "corridor": "Main",
+        "piece": "Overlay Lane #1 mirrored",
+        "region": 4,
+        "side": "right",
+        "subassembly": "Overlay Lane"
+      },
+      "basis": {
+        "avg_area_m2": 0.175,
+        "avg_thickness_m": 0.05,
+        "avg_width_m": 3.5,
+        "length_m": 100.0,
+        "own_length_m": 100.0,
+        "plan_area_m2": 350.0,
+        "volume_m3": 17.5
+      },
+      "params": {}
+    },
+    {
+      "uid": "corr:Main:@360.00:Overlay Lane #1 mirrored:point:E:LAN-3",
+      "element": "LAN-3",
+      "kind": "corridor-point",
+      "measure": "length",
+      "unit": "m",
+      "quantity": 100.0,
+      "measures": {
+        "length_m": 100.0,
+        "own_length_m": 100.0
+      },
+      "alignment": "Main Road",
+      "from": 360.0,
+      "to": 460.0,
+      "source": {
+        "assembly": "Overlay",
+        "code": "E",
+        "corridor": "Main",
+        "piece": "Overlay Lane #1 mirrored",
+        "region": 4,
+        "side": "right",
+        "subassembly": "Overlay Lane"
+      },
+      "basis": {
+        "alignment_length_m": 100.0,
+        "length_m": 100.0,
+        "own_length_m": 100.0
+      },
+      "params": {}
+    },
+    {
+      "uid": "earth:Main:@360.00:cut",
+      "element": "EARTHWORK-CUT",
+      "kind": "earthwork",
+      "measure": "volume",
+      "unit": "m3",
+      "quantity": 794.5,
+      "measures": {
+        "length_m": 100.0,
+        "volume_m3": 794.5
+      },
+      "alignment": "Main Road",
+      "from": 360.0,
+      "to": 460.0,
+      "source": {
+        "assembly": "Overlay",
+        "corridor": "Main",
+        "region": 4,
+        "surface": "EG"
+      },
+      "basis": {
+        "avg_cut_area_m2": 7.945,
+        "length_m": 100.0,
+        "volume_m3": 794.5
+      },
+      "params": {}
+    }
+  ]
+}

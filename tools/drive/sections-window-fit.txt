@@ -1,0 +1,14 @@
+# Section Viewer (RD_SECTIONWINDOW), Fit by its key: F frames the road
+# (the shown corridors' sections plus 20 %), F again goes back to the whole
+# cut line, and a third F frames the road again, which is how the run ends
+# (the state line says "fit road"). Nothing is clicked or typed first: F is
+# Fit only while no field has the keyboard.
+wait 1.5
+key F
+wait 0.5
+shot sections-window-fit-road.ppm
+key F
+wait 0.5
+shot sections-window-fit-line.ppm
+key F
+wait 0.5

@@ -1,0 +1,470 @@
+[
+ {
+  "rule": "Delta X and Delta Y",
+  "side": "Left",
+  "reverse": false,
+  "args": {
+   "DeltaX": 3.5,
+   "DeltaY": -0.07
+  },
+  "point": [
+   -3.5,
+   -0.07
+  ]
+ },
+ {
+  "rule": "Delta X and Angle",
+  "side": "Left",
+  "reverse": false,
+  "args": {
+   "DeltaX": 2.0,
+   "Angle": 30.0
+  },
+  "point": [
+   -2.0,
+   1.1547005383792515
+  ]
+ },
+ {
+  "rule": "Delta X and Angle",
+  "side": "Left",
+  "reverse": false,
+  "args": {
+   "DeltaX": 2.0,
+   "Angle": 150.0
+  },
+  "point": [
+   2.0,
+   1.1547005383792515
+  ]
+ },
+ {
+  "rule": "Delta X and Angle",
+  "side": "Left",
+  "reverse": false,
+  "args": {
+   "DeltaX": 2.0,
+   "Angle": -20.0
+  },
+  "point": [
+   -2.0,
+   -0.7279404685324044
+  ]
+ },
+ {
+  "rule": "Delta Y and Angle",
+  "side": "Left",
+  "reverse": false,
+  "args": {
+   "DeltaY": 1.0,
+   "Angle": 60.0
+  },
+  "point": [
+   -0.577350269189626,
+   1.0
+  ]
+ },
+ {
+  "rule": "Delta Y and Angle",
+  "side": "Left",
+  "reverse": false,
+  "args": {
+   "DeltaY": 1.0,
+   "Angle": 225.0
+  },
+  "point": [
+   1.0000000000000004,
+   -1.0
+  ]
+ },
+ {
+  "rule": "Delta X and Slope",
+  "side": "Left",
+  "reverse": false,
+  "args": {
+   "DeltaX": 3.5,
+   "Slope": -2.0
+  },
+  "point": [
+   -3.5,
+   -0.07
+  ]
+ },
+ {
+  "rule": "Delta Y and Slope",
+  "side": "Left",
+  "reverse": false,
+  "args": {
+   "DeltaY": -1.0,
+   "Slope": -50.0
+  },
+  "point": [
+   -2.0,
+   -1.0
+  ]
+ },
+ {
+  "rule": "Distance and Angle",
+  "side": "Left",
+  "reverse": false,
+  "args": {
+   "Distance": 2.5,
+   "Angle": -33.69
+  },
+  "point": [
+   -2.0801273701988956,
+   -1.3867480390285134
+  ]
+ },
+ {
+  "rule": "Delta X and Delta Y",
+  "side": "Left",
+  "reverse": true,
+  "args": {
+   "DeltaX": 3.5,
+   "DeltaY": -0.07
+  },
+  "point": [
+   3.5,
+   0.07
+  ]
+ },
+ {
+  "rule": "Delta X and Angle",
+  "side": "Left",
+  "reverse": true,
+  "args": {
+   "DeltaX": 2.0,
+   "Angle": 30.0
+  },
+  "point": [
+   2.0,
+   -1.1547005383792515
+  ]
+ },
+ {
+  "rule": "Delta X and Angle",
+  "side": "Left",
+  "reverse": true,
+  "args": {
+   "DeltaX": 2.0,
+   "Angle": 150.0
+  },
+  "point": [
+   -2.0,
+   -1.1547005383792515
+  ]
+ },
+ {
+  "rule": "Delta X and Angle",
+  "side": "Left",
+  "reverse": true,
+  "args": {
+   "DeltaX": 2.0,
+   "Angle": -20.0
+  },
+  "point": [
+   2.0,
+   0.7279404685324044
+  ]
+ },
+ {
+  "rule": "Delta Y and Angle",
+  "side": "Left",
+  "reverse": true,
+  "args": {
+   "DeltaY": 1.0,
+   "Angle": 60.0
+  },
+  "point": [
+   0.577350269189626,
+   -1.0
+  ]
+ },
+ {
+  "rule": "Delta Y and Angle",
+  "side": "Left",
+  "reverse": true,
+  "args": {
+   "DeltaY": 1.0,
+   "Angle": 225.0
+  },
+  "point": [
+   -1.0000000000000004,
+   1.0
+  ]
+ },
+ {
+  "rule": "Delta X and Slope",
+  "side": "Left",
+  "reverse": true,
+  "args": {
+   "DeltaX": 3.5,
+   "Slope": -2.0
+  },
+  "point": [
+   3.5,
+   0.07
+  ]
+ },
+ {
+  "rule": "Delta Y and Slope",
+  "side": "Left",
+  "reverse": true,
+  "args": {
+   "DeltaY": -1.0,
+   "Slope": -50.0
+  },
+  "point": [
+   2.0,
+   1.0
+  ]
+ },
+ {
+  "rule": "Distance and Angle",
+  "side": "Left",
+  "reverse": true,
+  "args": {
+   "Distance": 2.5,
+   "Angle": -33.69
+  },
+  "point": [
+   2.0801273701988956,
+   1.3867480390285134
+  ]
+ },
+ {
+  "rule": "Delta X and Delta Y",
+  "side": "Right",
+  "reverse": false,
+  "args": {
+   "DeltaX": 3.5,
+   "DeltaY": -0.07
+  },
+  "point": [
+   3.5,
+   -0.07
+  ]
+ },
+ {
+  "rule": "Delta X and Angle",
+  "side": "Right",
+  "reverse": false,
+  "args": {
+   "DeltaX": 2.0,
+   "Angle": 30.0
+  },
+  "point": [
+   2.0,
+   1.1547005383792515
+  ]
+ },
+ {
+  "rule": "Delta X and Angle",
+  "side": "Right",
+  "reverse": false,
+  "args": {
+   "DeltaX": 2.0,
+   "Angle": 150.0
+  },
+  "point": [
+   -2.0,
+   1.1547005383792515
+  ]
+ },
+ {
+  "rule": "Delta X and Angle",
+  "side": "Right",
+  "reverse": false,
+  "args": {
+   "DeltaX": 2.0,
+   "Angle": -20.0
+  },
+  "point": [
+   2.0,
+   -0.7279404685324044
+  ]
+ },
+ {
+  "rule": "Delta Y and Angle",
+  "side": "Right",
+  "reverse": false,
+  "args": {
+   "DeltaY": 1.0,
+   "Angle": 60.0
+  },
+  "point": [
+   0.577350269189626,
+   1.0
+  ]
+ },
+ {
+  "rule": "Delta Y and Angle",
+  "side": "Right",
+  "reverse": false,
+  "args": {
+   "DeltaY": 1.0,
+   "Angle": 225.0
+  },
+  "point": [
+   -1.0000000000000004,
+   -1.0
+  ]
+ },
+ {
+  "rule": "Delta X and Slope",
+  "side": "Right",
+  "reverse": false,
+  "args": {
+   "DeltaX": 3.5,
+   "Slope": -2.0
+  },
+  "point": [
+   3.5,
+   -0.07
+  ]
+ },
+ {
+  "rule": "Delta Y and Slope",
+  "side": "Right",
+  "reverse": false,
+  "args": {
+   "DeltaY": -1.0,
+   "Slope": -50.0
+  },
+  "point": [
+   2.0,
+   -1.0
+  ]
+ },
+ {
+  "rule": "Distance and Angle",
+  "side": "Right",
+  "reverse": false,
+  "args": {
+   "Distance": 2.5,
+   "Angle": -33.69
+  },
+  "point": [
+   2.0801273701988956,
+   -1.3867480390285134
+  ]
+ },
+ {
+  "rule": "Delta X and Delta Y",
+  "side": "Right",
+  "reverse": true,
+  "args": {
+   "DeltaX": 3.5,
+   "DeltaY": -0.07
+  },
+  "point": [
+   -3.5,
+   0.07
+  ]
+ },
+ {
+  "rule": "Delta X and Angle",
+  "side": "Right",
+  "reverse": true,
+  "args": {
+   "DeltaX": 2.0,
+   "Angle": 30.0
+  },
+  "point": [
+   -2.0,
+   -1.1547005383792515
+  ]
+ },
+ {
+  "rule": "Delta X and Angle",
+  "side": "Right",
+  "reverse": true,
+  "args": {
+   "DeltaX": 2.0,
+   "Angle": 150.0
+  },
+  "point": [
+   2.0,
+   -1.1547005383792515
+  ]
+ },
+ {
+  "rule": "Delta X and Angle",
+  "side": "Right",
+  "reverse": true,
+  "args": {
+   "DeltaX": 2.0,
+   "Angle": -20.0
+  },
+  "point": [
+   -2.0,
+   0.7279404685324044
+  ]
+ },
+ {
+  "rule": "Delta Y and Angle",
+  "side": "Right",
+  "reverse": true,
+  "args": {
+   "DeltaY": 1.0,
+   "Angle": 60.0
+  },
+  "point": [
+   -0.577350269189626,
+   -1.0
+  ]
+ },
+ {
+  "rule": "Delta Y and Angle",
+  "side": "Right",
+  "reverse": true,
+  "args": {
+   "DeltaY": 1.0,
+   "Angle": 225.0
+  },
+  "point": [
+   1.0000000000000004,
+   1.0
+  ]
+ },
+ {
+  "rule": "Delta X and Slope",
+  "side": "Right",
+  "reverse": true,
+  "args": {
+   "DeltaX": 3.5,
+   "Slope": -2.0
+  },
+  "point": [
+   -3.5,
+   0.07
+  ]
+ },
+ {
+  "rule": "Delta Y and Slope",
+  "side": "Right",
+  "reverse": true,
+  "args": {
+   "DeltaY": -1.0,
+   "Slope": -50.0
+  },
+  "point": [
+   -2.0,
+   1.0
+  ]
+ },
+ {
+  "rule": "Distance and Angle",
+  "side": "Right",
+  "reverse": true,
+  "args": {
+   "Distance": 2.5,
+   "Angle": -33.69
+  },
+  "point": [
+   -2.0801273701988956,
+   1.3867480390285134
+  ]
+ }
+]

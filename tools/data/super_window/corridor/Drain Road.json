@@ -1,0 +1,8 @@
+{
+  "name": "Drain Road",
+  "alignment": "Drain Straight",
+  "profile": "FG",
+  "assembly": "Road",
+  "surface": "EG",
+  "frequency": 10.0
+}

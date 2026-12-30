@@ -1,0 +1,10 @@
+[package]
+name = "civil_ribbon"
+version = "0.1.0"
+description = "Civil-OCS ribbon tabs, shared by the plugin and its tab plugins."
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+ocs_plugin_api = { git = "https://github.com/HakanSeven12/OpenCADStudio", tag = "v2026.53", features = ["host"] }

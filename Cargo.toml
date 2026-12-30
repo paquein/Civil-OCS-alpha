@@ -1,0 +1,13 @@
+[workspace]
+resolver = "2"
+members = ["crates/civil_engine", "crates/civil_landxml", "crates/civil_plugin", "crates/civil_editor", "crates/civil_geo", "crates/civil_ribbon"]
+
+[workspace.package]
+edition = "2021"
+license = "GPL-3.0-only"
+repository = "https://github.com/paquein/Civil-OCS-alpha"
+
+[profile.release]
+# The runner loads the cdylib into a copy of the host process; unwinding must
+# stay enabled so `export_plugin!` can catch panics at the C boundary.
+panic = "unwind"

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LandXML xmlns="http://www.landxml.org/schema/LandXML-1.2" version="1.2">
+  <Units>
+    <Metric areaUnit="squareMeter" linearUnit="meter" volumeUnit="cubicMeter" temperatureUnit="celsius" pressureUnit="milliBars" angularUnit="decimal degrees" directionUnit="decimal degrees"/>
+  </Units>
+  <Alignments name="Test">
+    <Alignment name="Main Road" desc="line, curve, line" length="409.62634015954654" staStart="1000.">
+      <CoordGeom>
+        <Line dir="29.99999999999989" length="120.0000000000004" staStart="1000.">
+          <Start>5000.0 2000.0</Start>
+          <End>5103.923048454133 2060.0</End>
+        </Line>
+        <Curve rot="cw" crvType="arc" delta="40." dirStart="30.000000000000018" dirEnd="69.99999999999997" length="139.62634015954612" radius="200." staStart="1120.0000000000005">
+          <Start>5103.923048454133 2060.0</Start>
+          <Center>5003.923048454133 2233.2050807568876</Center>
+          <End>5191.861572611315 2164.8010520917537</End>
+          <PI>5166.964542273314 2096.3970234266203 0.</PI>
+        </Curve>
+        <Line>
+          <Start>5191.861572611315 2164.8010520917537</Start>
+          <End>5243.164594110165 2305.75494520964</End>
+        </Line>
+      </CoordGeom>
+    </Alignment>
+    <Alignment name="Ramp A" length="100." staStart="0.">
+      <StaEquation staBack="50." staAhead="60." staInternal="50." desc="gap"/>
+      <CoordGeom>
+        <Line><Start>0 0</Start><End>100 0</End></Line>
+      </CoordGeom>
+    </Alignment>
+    <Alignment name="Spiral Road" staStart="1000.">
+      <CoordGeom>
+        <Line><Start>5000.0 2000.0</Start><End>5176.411504467641 2000.0</End></Line>
+        <Spiral length="60.0" radiusStart="INF" radiusEnd="200.0" rot="cw" spiType="clothoid"><Start>5176.411504467641 2000.0</Start><PI>5216.458749096659 2000.0</PI><End>5236.276645019647 2002.9951820217775</End></Spiral>
+        <Curve rot="cw"><Start>5236.276645019647 2002.9951820217775</Start><Center>5206.389018524927 2200.749397608986</Center><End>5338.666140485116 2050.740187871952</End><PI>5300.0 2000.0</PI></Curve>
+        <Spiral length="60.0" radiusStart="200.0" radiusEnd="INF" rot="cw" spiType="clothoid"><Start>5338.666140485116 2050.740187871952</Start><PI>5353.699280978382 2063.996311025713</PI><End>5379.441153628 2094.674280235998</End></Spiral>
+        <Line><Start>5379.441153628 2094.674280235998</Start><End>5557.115043874615 2306.4177772475914</End></Line>
+      </CoordGeom>
+    </Alignment>
+    <Alignment name="Bloss Road" staStart="0.">
+      <CoordGeom>
+        <Line><Start>0 0</Start><End>100 0</End></Line>
+        <Spiral length="60." radiusStart="INF" radiusEnd="300." rot="cw" spiType="bloss">
+          <Start>100 0</Start><PI>140 0</PI><End>159.9 2.0</End>
+        </Spiral>
+      </CoordGeom>
+    </Alignment>
+  </Alignments>
+</LandXML>

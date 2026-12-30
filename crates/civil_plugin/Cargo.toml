@@ -1,0 +1,28 @@
+[package]
+name = "civil_plugin"
+version = "0.1.0"
+description = "Civil-OCS: civil and road design tools for Open CAD Studio."
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+# Pinned to the tag v2026.45 (plugin API 16). It pulls the opencaddocument
+# rev d657f94, the same codec the host embeds. Bump both together.
+ocs_plugin_api = { git = "https://github.com/HakanSeven12/OpenCADStudio", tag = "v2026.53", features = ["host"] }
+civil_engine = { path = "../civil_engine" }
+civil_landxml = { path = "../civil_landxml" }
+civil_geo = { path = "../civil_geo" }
+civil_ribbon = { path = "../civil_ribbon" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+# The GeoTIFF writer for the terrain tests.
+civil_geo = { path = "../civil_geo", features = ["test-support"] }
+# Icon-set tests: the SVGs are generated, so parse them for real rather than
+# trusting the generator.
+roxmltree = "0.20"

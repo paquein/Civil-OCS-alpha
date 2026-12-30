@@ -1,0 +1,6 @@
+# LF in every checkout, Windows too (the release build runs on
+# windows-latest, where git would otherwise turn text files to CRLF and
+# change what include_str!/include_bytes! embed and what tests compare).
+* text=auto eol=lf
+# Real CRLF files from a Windows program: kept byte for byte.
+crates/civil_engine/tests/fixtures/profile_design/*.txt -text

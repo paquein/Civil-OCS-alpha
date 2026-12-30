@@ -1,0 +1,1325 @@
+{
+ "source": "Road component_designer/models/logic_nodes.py",
+ "cases": [
+  {
+   "node": "LessNode",
+   "expr": "-2.5 < -2.5",
+   "value": 0.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "-2.5 < -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "-2.5 < 0.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "-2.5 < 0.5",
+   "value": 1.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "-2.5 < 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "-2.5 < 3.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "-1.0 < -2.5",
+   "value": 0.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "-1.0 < -1.0",
+   "value": 0.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "-1.0 < 0.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "-1.0 < 0.5",
+   "value": 1.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "-1.0 < 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "-1.0 < 3.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "0.0 < -2.5",
+   "value": 0.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "0.0 < -1.0",
+   "value": 0.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "0.0 < 0.0",
+   "value": 0.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "0.0 < 0.5",
+   "value": 1.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "0.0 < 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "0.0 < 3.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "0.5 < -2.5",
+   "value": 0.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "0.5 < -1.0",
+   "value": 0.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "0.5 < 0.0",
+   "value": 0.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "0.5 < 0.5",
+   "value": 0.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "0.5 < 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "0.5 < 3.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "1.0 < -2.5",
+   "value": 0.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "1.0 < -1.0",
+   "value": 0.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "1.0 < 0.0",
+   "value": 0.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "1.0 < 0.5",
+   "value": 0.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "1.0 < 1.0",
+   "value": 0.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "1.0 < 3.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "3.0 < -2.5",
+   "value": 0.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "3.0 < -1.0",
+   "value": 0.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "3.0 < 0.0",
+   "value": 0.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "3.0 < 0.5",
+   "value": 0.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "3.0 < 1.0",
+   "value": 0.0
+  },
+  {
+   "node": "LessNode",
+   "expr": "3.0 < 3.0",
+   "value": 0.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "-2.5 <= -2.5",
+   "value": 1.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "-2.5 <= -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "-2.5 <= 0.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "-2.5 <= 0.5",
+   "value": 1.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "-2.5 <= 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "-2.5 <= 3.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "-1.0 <= -2.5",
+   "value": 0.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "-1.0 <= -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "-1.0 <= 0.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "-1.0 <= 0.5",
+   "value": 1.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "-1.0 <= 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "-1.0 <= 3.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "0.0 <= -2.5",
+   "value": 0.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "0.0 <= -1.0",
+   "value": 0.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "0.0 <= 0.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "0.0 <= 0.5",
+   "value": 1.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "0.0 <= 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "0.0 <= 3.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "0.5 <= -2.5",
+   "value": 0.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "0.5 <= -1.0",
+   "value": 0.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "0.5 <= 0.0",
+   "value": 0.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "0.5 <= 0.5",
+   "value": 1.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "0.5 <= 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "0.5 <= 3.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "1.0 <= -2.5",
+   "value": 0.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "1.0 <= -1.0",
+   "value": 0.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "1.0 <= 0.0",
+   "value": 0.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "1.0 <= 0.5",
+   "value": 0.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "1.0 <= 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "1.0 <= 3.0",
+   "value": 1.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "3.0 <= -2.5",
+   "value": 0.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "3.0 <= -1.0",
+   "value": 0.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "3.0 <= 0.0",
+   "value": 0.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "3.0 <= 0.5",
+   "value": 0.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "3.0 <= 1.0",
+   "value": 0.0
+  },
+  {
+   "node": "LessEqualNode",
+   "expr": "3.0 <= 3.0",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "-2.5 > -2.5",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "-2.5 > -1.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "-2.5 > 0.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "-2.5 > 0.5",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "-2.5 > 1.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "-2.5 > 3.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "-1.0 > -2.5",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "-1.0 > -1.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "-1.0 > 0.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "-1.0 > 0.5",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "-1.0 > 1.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "-1.0 > 3.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "0.0 > -2.5",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "0.0 > -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "0.0 > 0.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "0.0 > 0.5",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "0.0 > 1.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "0.0 > 3.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "0.5 > -2.5",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "0.5 > -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "0.5 > 0.0",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "0.5 > 0.5",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "0.5 > 1.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "0.5 > 3.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "1.0 > -2.5",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "1.0 > -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "1.0 > 0.0",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "1.0 > 0.5",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "1.0 > 1.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "1.0 > 3.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "3.0 > -2.5",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "3.0 > -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "3.0 > 0.0",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "3.0 > 0.5",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "3.0 > 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterNode",
+   "expr": "3.0 > 3.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "-2.5 >= -2.5",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "-2.5 >= -1.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "-2.5 >= 0.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "-2.5 >= 0.5",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "-2.5 >= 1.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "-2.5 >= 3.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "-1.0 >= -2.5",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "-1.0 >= -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "-1.0 >= 0.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "-1.0 >= 0.5",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "-1.0 >= 1.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "-1.0 >= 3.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "0.0 >= -2.5",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "0.0 >= -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "0.0 >= 0.0",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "0.0 >= 0.5",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "0.0 >= 1.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "0.0 >= 3.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "0.5 >= -2.5",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "0.5 >= -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "0.5 >= 0.0",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "0.5 >= 0.5",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "0.5 >= 1.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "0.5 >= 3.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "1.0 >= -2.5",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "1.0 >= -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "1.0 >= 0.0",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "1.0 >= 0.5",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "1.0 >= 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "1.0 >= 3.0",
+   "value": 0.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "3.0 >= -2.5",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "3.0 >= -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "3.0 >= 0.0",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "3.0 >= 0.5",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "3.0 >= 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "GreaterEqualNode",
+   "expr": "3.0 >= 3.0",
+   "value": 1.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "-2.5 == -2.5",
+   "value": 1.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "-2.5 == -1.0",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "-2.5 == 0.0",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "-2.5 == 0.5",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "-2.5 == 1.0",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "-2.5 == 3.0",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "-1.0 == -2.5",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "-1.0 == -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "-1.0 == 0.0",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "-1.0 == 0.5",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "-1.0 == 1.0",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "-1.0 == 3.0",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "0.0 == -2.5",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "0.0 == -1.0",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "0.0 == 0.0",
+   "value": 1.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "0.0 == 0.5",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "0.0 == 1.0",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "0.0 == 3.0",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "0.5 == -2.5",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "0.5 == -1.0",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "0.5 == 0.0",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "0.5 == 0.5",
+   "value": 1.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "0.5 == 1.0",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "0.5 == 3.0",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "1.0 == -2.5",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "1.0 == -1.0",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "1.0 == 0.0",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "1.0 == 0.5",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "1.0 == 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "1.0 == 3.0",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "3.0 == -2.5",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "3.0 == -1.0",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "3.0 == 0.0",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "3.0 == 0.5",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "3.0 == 1.0",
+   "value": 0.0
+  },
+  {
+   "node": "EqualNode",
+   "expr": "3.0 == 3.0",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "-2.5 != -2.5",
+   "value": 0.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "-2.5 != -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "-2.5 != 0.0",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "-2.5 != 0.5",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "-2.5 != 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "-2.5 != 3.0",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "-1.0 != -2.5",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "-1.0 != -1.0",
+   "value": 0.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "-1.0 != 0.0",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "-1.0 != 0.5",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "-1.0 != 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "-1.0 != 3.0",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "0.0 != -2.5",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "0.0 != -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "0.0 != 0.0",
+   "value": 0.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "0.0 != 0.5",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "0.0 != 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "0.0 != 3.0",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "0.5 != -2.5",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "0.5 != -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "0.5 != 0.0",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "0.5 != 0.5",
+   "value": 0.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "0.5 != 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "0.5 != 3.0",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "1.0 != -2.5",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "1.0 != -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "1.0 != 0.0",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "1.0 != 0.5",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "1.0 != 1.0",
+   "value": 0.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "1.0 != 3.0",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "3.0 != -2.5",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "3.0 != -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "3.0 != 0.0",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "3.0 != 0.5",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "3.0 != 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "NotEqualNode",
+   "expr": "3.0 != 3.0",
+   "value": 0.0
+  },
+  {
+   "node": "AndNode",
+   "expr": "0.0 and 0.0",
+   "value": 0.0
+  },
+  {
+   "node": "AndNode",
+   "expr": "0.0 and 1.0",
+   "value": 0.0
+  },
+  {
+   "node": "AndNode",
+   "expr": "0.0 and -1.0",
+   "value": 0.0
+  },
+  {
+   "node": "AndNode",
+   "expr": "0.0 and 0.25",
+   "value": 0.0
+  },
+  {
+   "node": "AndNode",
+   "expr": "1.0 and 0.0",
+   "value": 0.0
+  },
+  {
+   "node": "AndNode",
+   "expr": "1.0 and 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "AndNode",
+   "expr": "1.0 and -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "AndNode",
+   "expr": "1.0 and 0.25",
+   "value": 1.0
+  },
+  {
+   "node": "AndNode",
+   "expr": "-1.0 and 0.0",
+   "value": 0.0
+  },
+  {
+   "node": "AndNode",
+   "expr": "-1.0 and 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "AndNode",
+   "expr": "-1.0 and -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "AndNode",
+   "expr": "-1.0 and 0.25",
+   "value": 1.0
+  },
+  {
+   "node": "AndNode",
+   "expr": "0.25 and 0.0",
+   "value": 0.0
+  },
+  {
+   "node": "AndNode",
+   "expr": "0.25 and 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "AndNode",
+   "expr": "0.25 and -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "AndNode",
+   "expr": "0.25 and 0.25",
+   "value": 1.0
+  },
+  {
+   "node": "OrNode",
+   "expr": "0.0 or 0.0",
+   "value": 0.0
+  },
+  {
+   "node": "OrNode",
+   "expr": "0.0 or 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "OrNode",
+   "expr": "0.0 or -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "OrNode",
+   "expr": "0.0 or 0.25",
+   "value": 1.0
+  },
+  {
+   "node": "OrNode",
+   "expr": "1.0 or 0.0",
+   "value": 1.0
+  },
+  {
+   "node": "OrNode",
+   "expr": "1.0 or 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "OrNode",
+   "expr": "1.0 or -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "OrNode",
+   "expr": "1.0 or 0.25",
+   "value": 1.0
+  },
+  {
+   "node": "OrNode",
+   "expr": "-1.0 or 0.0",
+   "value": 1.0
+  },
+  {
+   "node": "OrNode",
+   "expr": "-1.0 or 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "OrNode",
+   "expr": "-1.0 or -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "OrNode",
+   "expr": "-1.0 or 0.25",
+   "value": 1.0
+  },
+  {
+   "node": "OrNode",
+   "expr": "0.25 or 0.0",
+   "value": 1.0
+  },
+  {
+   "node": "OrNode",
+   "expr": "0.25 or 1.0",
+   "value": 1.0
+  },
+  {
+   "node": "OrNode",
+   "expr": "0.25 or -1.0",
+   "value": 1.0
+  },
+  {
+   "node": "OrNode",
+   "expr": "0.25 or 0.25",
+   "value": 1.0
+  },
+  {
+   "node": "NotNode",
+   "expr": "not 0.0",
+   "value": 1.0
+  },
+  {
+   "node": "NotNode",
+   "expr": "not 1.0",
+   "value": 0.0
+  },
+  {
+   "node": "NotNode",
+   "expr": "not -1.0",
+   "value": 0.0
+  },
+  {
+   "node": "NotNode",
+   "expr": "not 0.25",
+   "value": 0.0
+  },
+  {
+   "node": "IfElseNode",
+   "expr": "if(0.0, 2.0, -3.0)",
+   "value": -3.0
+  },
+  {
+   "node": "IfElseNode",
+   "expr": "if(0.0, 0.0, 7.5)",
+   "value": 7.5
+  },
+  {
+   "node": "IfElseNode",
+   "expr": "if(1.0, 2.0, -3.0)",
+   "value": 2.0
+  },
+  {
+   "node": "IfElseNode",
+   "expr": "if(1.0, 0.0, 7.5)",
+   "value": 0.0
+  },
+  {
+   "node": "IfElseNode",
+   "expr": "if(-1.0, 2.0, -3.0)",
+   "value": 2.0
+  },
+  {
+   "node": "IfElseNode",
+   "expr": "if(-1.0, 0.0, 7.5)",
+   "value": 0.0
+  },
+  {
+   "node": "IfElseNode",
+   "expr": "if(0.25, 2.0, -3.0)",
+   "value": 2.0
+  },
+  {
+   "node": "IfElseNode",
+   "expr": "if(0.25, 0.0, 7.5)",
+   "value": 0.0
+  },
+  {
+   "node": "Greater+Less+And",
+   "expr": "1.0 > 0.2 and abs(0.2 - 1.0) < 2.0",
+   "value": 1.0
+  },
+  {
+   "node": "Greater+Less+And",
+   "expr": "0.2 > 1.0 and abs(1.0 - 0.2) < 2.0",
+   "value": 0.0
+  },
+  {
+   "node": "Greater+Less+And",
+   "expr": "-1.0 > 3.5 and abs(3.5 - -1.0) < 2.0",
+   "value": 0.0
+  },
+  {
+   "node": "Greater+Less+And",
+   "expr": "0.4 > 0.4 and abs(0.4 - 0.4) < 2.0",
+   "value": 0.0
+  }
+ ]
+}
